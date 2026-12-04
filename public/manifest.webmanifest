@@ -1,0 +1,19 @@
+{
+  "name": "Muse Charm Dock",
+  "short_name": "Muse Charm",
+  "description": "Companheiro de mesa estilo Muse Charm para Android",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "landscape",
+  "background_color": "#0c0d0e",
+  "theme_color": "#0c0d0e",
+  "icons": [
+    {
+      "src": "/charm-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
+

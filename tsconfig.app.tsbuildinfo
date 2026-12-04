@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/main.tsx","./src/types.ts","./src/components/charmavatar.tsx","./src/components/devicedrawer.tsx","./src/components/notesdrawer.tsx","./src/components/settingsdrawer.tsx","./src/hooks/usespeech.ts","./src/hooks/usewakelock.ts","./src/services/ai.ts","./src/services/device.ts","./src/services/weather.ts"],"version":"5.7.3"}
